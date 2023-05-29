@@ -2,7 +2,7 @@
 [Hangar]: https://hangar.papermc.io/srnyx/SimpleChatFormatter
 [Polymart]: https://polymart.org/resource/####
 [Spigot]: https://spigotmc.org/resources/######
-[BuiltByBit]: https://builtbybit.com/resources/#####
+[BuiltByBit]: https://builtbybit.com/resources/29077
 [Bukkit]: https://dev.bukkit.org/projects/simple-chat-formatter
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
