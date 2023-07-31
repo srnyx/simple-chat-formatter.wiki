@@ -1,9 +1,8 @@
 [Modrinth]: https://modrinth.com/plugin/simple-chat-formatter
 [Hangar]: https://hangar.papermc.io/srnyx/SimpleChatFormatter
-[Polymart]: https://polymart.org/resource/####
 [Spigot]: https://spigotmc.org/resources/######
-[BuiltByBit]: https://builtbybit.com/resources/29077
 [Bukkit]: https://dev.bukkit.org/projects/simple-chat-formatter
+[GitHub]: https://github.com/srnyx/simple-chat-formatter/releases
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://srnyx.com/discord
@@ -17,6 +16,6 @@
 > © 2023 **[srnyx](https://srnyx.com)**  
 > Thank you for using my plugin
 >
-> **[Modrinth]** | **[Hangar]** | **[Polymart]** | **[Spigot]** | **[BuiltByBit]** | **[Bukkit]**
+> **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]** | **[GitHub]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues] [![starsImg]][stars]
