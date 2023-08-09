@@ -1,6 +1,6 @@
 [Modrinth]: https://modrinth.com/plugin/simple-chat-formatter
 [Hangar]: https://hangar.papermc.io/srnyx/SimpleChatFormatter
-[Spigot]: https://spigotmc.org/resources/######
+[Spigot]: https://spigotmc.org/resources/111804
 [Bukkit]: https://dev.bukkit.org/projects/simple-chat-formatter
 [GitHub]: https://github.com/srnyx/simple-chat-formatter/releases
 
